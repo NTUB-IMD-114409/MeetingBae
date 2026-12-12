@@ -1,6 +1,6 @@
 from flask import Blueprint, request, jsonify, send_file, current_app
 import os, io
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from db import get_db
 
 formal_doc_bp = Blueprint('formal_doc', __name__)

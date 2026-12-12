@@ -22,7 +22,7 @@ import whisper
 from transcribe_and_polish import transcribe_audio, polish_text
 from punctuation_utils import auto_polish_text
 from embedding_utils import build_doc_embeddings
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from flask import send_file
 import io
 from db import get_connection

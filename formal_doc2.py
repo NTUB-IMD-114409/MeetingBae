@@ -1,6 +1,6 @@
 from flask import Blueprint, request, jsonify, send_file, current_app, Response
 import os, io, json, re, logging
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from db import get_db
 
 # LangChain / 向量檢索

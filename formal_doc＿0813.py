@@ -1,7 +1,7 @@
 #USE_LLAMA_GPU=1 CUDA_VISIBLE_DEVICES=0 python3 app.py
 from flask import Blueprint, request, jsonify, send_file, current_app, Response
 import os, io, json, re, logging, threading
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from db import get_db
 from copy import deepcopy
 
